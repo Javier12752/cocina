@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="icon" href="https://static.vecteezy.com/system/resources/previews/011/676/067/non_2x/tiramisu-dessert-icon-cafe-dessert-menu-symbol-vector.jpg">
+  <!--He inclòs la etiqueta <link> per poder posar una icona a dalt de la pestanya de la web, he agafat el link d'una imatge que he buscat i despres amb aixo ho posem aqui al html
+  per a que tingui la imatge ya disponibli, per ultim posar el rel="icon" per especificar que vols posar aquesta imatge com icona de la pestanya de la pagina web.-->
+  <title>Tiramisú</title>
+  <meta name="author" content="Sergio Señor Galán">
+  <link rel="stylesheet" href="receta.css">
+</head>
+<body>
+  <header>
+  <nav class="navegacion">
+    <ul >
+      <li><a href="index.html" target="_blank" rel="noopener noreferrer">Inicio</a></li>
+      <li><a href="index.html" target="_blank" rel="noopener noreferrer">Ingredientes</a></li>
+      <li><a href="index.html" target="_blank" rel="noopener noreferrer">Recetas</a></li>
+      <li><a href="registrate.html" target="_blank" rel="noopener noreferrer">Registrate</a></li>
+      <li><a href="login.html" target="_blank" rel="noopener noreferrer">Login</a></li>
+    </ul>
+  </nav>
+  </header>
+
+  <div class="registrar">
+    <h1 class="registrarme">REGISTRATE</h1>
+
+    <form>
+
+      <div class="fila2">
+        <div>
+          <label>Nombre</label>
+          <input type="text" required placeholder="Tu nombre">
+        </div>
+        <div class="segundo">  
+          <label>Apellidos</label>
+          <input type="text" required placeholder="Tus apellidos">
+        </div>
+      </div>
+      
+      <div class="fila2">
+        <div>
+          <label>Edad</label>
+          <input type="number" min="6" max="100" placeholder="Pon tu edad">
+        </div>
+        <div class="segundo">
+          <label>Género</label>
+          <select required>
+            <option value="Hombre">Hombre</option>
+            <option value="Mujer">Mujer</option>
+            <option value="No binario">No binario</option>
+          </select>
+        </div>
+      </div>
+      
+      <div class="fila3">
+        <div>  
+          <label>Email</label>
+          <input type="email" required placeholder="Email">
+        </div>
+        <div class="tercero">  
+          <label>Contraseña</label>
+          <input placeholder="Password" pattern=".{8,}" title="La contraseña debe tener al menos 8 caracteres" required>
+        </div>
+      </div>   
+      
+         
+      <legend>Recetas que más te gustan (puedes marcar varias)</legend>
+      <label><input type="checkbox" class="preferencias" value="veganas"> Veganas</label><br>
+      <label><input type="checkbox" class="preferencias" value="cassola"> Cazuela / guisos</label><br>
+      <label><input type="checkbox" class="preferencias" value="peix"> Pescado / marisco</label><br>
+      <label><input type="checkbox" class="preferencias" value="postres"> Postres</label><br>
+      <label><input type="checkbox" class="preferencias" value="carns"> Carnes</label><br>
+        <br>
+      <label>
+        <input type="checkbox" required>
+        <a href="https://recetasdecocina.elmundo.es/politica-de-privacidad">Acepto la política de privacidad</a>
+      </label><br>
+
+      <label>
+        <input type="checkbox" required>
+        <a href="https://cookpad.com/es/terminos">Acepto los términos de uso</a>
+      </label><br>
+
+      <label>
+        <input type="checkbox">
+        <a href="https://recetasdecocina.elmundo.es/2017/03/suscribete-a-la-newsletter-para-recibir-recetas-cada-semana.html">Quiero recibir noticias y nuevas recetas por email</a>
+      </label>
+
+        <div class="botones">
+          <button type="submit">Registrarme</button>
+          <button type="reset">Borrar</button>
+        </div>
+      </form>
+  </div>
+
+  <footer>
+    <a href="https://recetasdecocina.elmundo.es/2020/04/tiramisu-casero-receta-tradicional-italiana.html"><p>Autor/a de la receta: <strong>Sergio Señor Galán</strong> — Todos los derechos reservados a sergio.senor.galan@gmail.com</p></a>
+  </footer>
+
+</body>
+</html>

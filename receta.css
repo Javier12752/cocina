@@ -1,0 +1,335 @@
+body{
+  font-family: Arial, sans-serif;
+  background: #f6e9d5;
+  color: #3a2a20;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header con diferentes opciones de botones*/
+.navegacion{
+  padding: 30px 20px;
+  background-color: #CDB885;
+  list-style: none;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.navegacion ul{
+  display: flex;
+  list-style: none;
+  text-decoration: none;
+  gap: 50px;
+}
+
+.navegacion li a{
+  text-decoration: none;
+  color: black;
+  padding: 10px 15px;
+  background-color: #e6d3a3;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.navegacion li a:hover{
+  background-color: #b89d5a;
+  color: white;
+}
+
+/* Menu */
+nav.menu{
+  background: #4a2c16;
+  padding: 10px;
+  text-align: center;
+}
+
+nav.menu a{
+  color: #f6e9d5;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav.menu a:hover{
+  color: #c59a6d;
+  text-shadow: 0 0 5px #c59a6d;
+  transform: scale(1.1);
+}
+
+/* Registrate */
+.registrar {
+  width: 620px;
+  max-width: 95%;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #C9B59C;
+  border-radius: 12px;
+}
+
+.registrar a {
+  color: #3a2a20;
+  text-decoration: none;
+}
+
+.registrar a:hover {
+  color: #b89d5a;
+  text-decoration: underline;
+}
+
+.registrarme {
+  text-align: center;
+  margin: 0 0 35px 0;
+  font-size: 36px;
+  color: #4a2c16;
+}
+
+.fila2 {
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.fila2 div {
+  width: 48%;
+  float: left;
+}
+
+.fila2 .segundo {
+  float: right;
+}
+
+.fila2 label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #4a2c16;
+}
+
+.fila2 input,
+.fila2 select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #777;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.fila3 {
+  overflow: hidden;
+  margin-bottom: 20px;
+}
+
+.fila3 div {
+  width: 48%;
+  float: left;
+}
+
+.fila3 .tercero {
+  float: right;
+}
+
+.fila3 label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #4a2c16;
+}
+
+.fila3 input,
+.fila3 select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #777;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* email correcto registrate */
+.fila3 input:valid {
+  border-color: green;
+  color: green;
+}
+
+/* email incorrecto registrate */
+.fila3 input:invalid {
+  border-color: red;
+  color: red;
+}
+
+form input,
+form select {
+  padding: 10px;
+  border: 2px solid #777;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+legend {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  color: #4a2c16;
+  margin: 30px 0 15px 0;
+}
+
+.preferencias{
+  margin-left: 240px;
+
+}
+
+.botones {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.botones button {
+  padding: 10px 30px;
+  margin: 0 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.botones button[type="submit"] {
+  background-color: #4a2c16;
+  color: white;
+}
+
+.botones button[type="reset"] {
+  background-color: #888;
+  color: white;
+}
+
+/* Login */
+.cuadrado {
+  width: 700px;
+  height: 700px;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 15px;
+  margin: 80px auto;
+  background-color: #C9B59C;
+}
+
+.login{
+  margin-left: 278px;
+  margin-top: -50px;
+  font-size: 40px;
+}
+
+.cuadrado input {
+  width: 70%;
+  padding: 20px;
+  margin-left: 90px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 2px solid gray;
+  outline: none;
+  margin-top: 30px;
+}
+
+/* email correcto login */
+.cuadrado input:valid {
+  border-color: green;
+  color: green;
+}
+
+/* email incorrecto login */
+.cuadrado input:invalid {
+  border-color: red;
+  color: red;
+}
+
+/* Boton */
+.cuadrado button {
+  margin-left: 265px;
+  font-size: 20px;
+  background: #4a2c16;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  height: 70px;
+  width: 160px;
+  margin-top: 50px;
+}
+
+.cuadrado button:hover {
+  background: #b89d5a;
+}
+
+/* Link para ir al apartado Registrate */
+.registrate {
+  color: #4a2c16;
+  text-decoration: none;
+  font-size: 14px;
+  margin-left: 227px;
+  margin-top: 10px;
+}
+
+.registrate:hover {
+  text-decoration: underline;
+}
+
+/* Comentario: <details> permite mostrar u ocultar contenido sin JS */
+details{
+  background: white;
+  border: 2px solid var(#c59a6d);
+  border-radius: 8px;
+  padding: 10px;
+  width: 60%;
+}
+summary{
+  cursor: pointer;
+  font-weight: bold;
+  color: #4a2c16;
+}
+
+/* Imagen con sombra */
+img.responsive{
+  width: 400px;
+  height: 300px;
+  border-radius: 12px;
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.8);
+}
+
+/* Enlaces de mercados */
+.markets a{
+  display: inline-block;
+  margin: 8px 0;
+  padding: 6px 10px;
+  background: white;
+  border-left: 4px solid #4a2c16;
+  color: hsl(25, 54%, 19%);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.markets a:hover{
+  background: #c59a6d;
+  color: white;
+}
+
+/* Footer */
+footer{
+  text-align: center;
+  background: #4a2c16;
+  color: #f6e9d5;
+  padding: 20px;
+  margin-top: 40px;
+}
+
+footer a {
+  color: #f6e9d5;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
